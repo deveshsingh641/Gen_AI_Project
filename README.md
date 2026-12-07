@@ -1,10 +1,10 @@
-# Arena360 AI - FIFA World Cup 2026 Smart Stadium Platform ⚽🏟️
+# Arena360 AI
 
-> **Transforming stadium operations and fan experience using real-time telemetry and Generative AI.**
-> 
-> Developed for the Gen AI Project Hackathon.
+Explore a simulated stadium from two viewpoints. Follow changes in the operations dashboard, then switch to the fan assistant to ask a question.
 
----
+**[Open Arena360 AI](https://gen-ai-project-beryl.vercel.app)** · JavaScript · Chart.js · Gemini
+
+![Arena360 AI illustrative workflow](./walkthroughs/Arena360-AI.svg)
 
 ## 🌟 Introduction
 
@@ -64,11 +64,11 @@ Our implementation leverages a **hybrid client-side AI architecture** to deliver
 
 ## 📂 File Architecture
 
-* 📄 [index.html](file:///c:/Users/user/OneDrive/Desktop/PromptWars/index.html) – Single-page responsive structure containing both the Operator Command Center and the Fan App views.
-* 📄 [style.css](file:///c:/Users/user/OneDrive/Desktop/PromptWars/style.css) – Visual theme layout (dark mode, glassmorphic cards, animations, responsive layout).
-* 📄 [app.js](file:///c:/Users/user/OneDrive/Desktop/PromptWars/app.js) – Core event controller, state synchronization, and DOM coordinator.
-* 📄 [ai-engine.js](file:///c:/Users/user/OneDrive/Desktop/PromptWars/ai-engine.js) – Simulated GenAI agent logic, chain-of-thought blueprint generator, and multilingual translations.
-* 📄 [mock-data.js](file:///c:/Users/user/OneDrive/Desktop/PromptWars/mock-data.js) – Live-updating simulator generating telemetry events (gate traffic, transit queue times, safety incidents).
+* 📄 [index.html](./index.html) – Single-page responsive structure containing both the Operator Command Center and the Fan App views.
+* 📄 [style.css](./style.css) – Visual theme layout (dark mode, glassmorphic cards, animations, responsive layout).
+* 📄 [app.js](./app.js) – Core event controller, state synchronization, and DOM coordinator.
+* 📄 [ai-engine.js](./ai-engine.js) – Simulated GenAI agent logic, chain-of-thought blueprint generator, and multilingual translations.
+* 📄 [mock-data.js](./mock-data.js) – Live-updating simulator generating telemetry events (gate traffic, transit queue times, safety incidents).
 
 ---
 
